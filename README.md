@@ -87,6 +87,7 @@ Maintained by [AdMapix](https://www.admapix.com) — AI-powered ad intelligence 
 
 - [AdMapix Deep Research](https://www.admapix.com) — Natural language queries that orchestrate dozens of API calls and generate shareable reports across creatives, downloads, revenue, and rankings.
 - [Browse AI](https://www.browse.ai/) — Build your own ad scrapers using natural language.
+- [QuickAds](https://github.com/quickads-ai/quickads-mcp) — Searches the ads brands run on Meta, TikTok, YouTube, Google and LinkedIn from AI assistants over MCP, with brand snapshots, competitor lists and ad transcripts.
 
 ## Niche & Channel-Specific
 
